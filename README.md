@@ -15,28 +15,42 @@ An ETL pipeline that collects job postings from the Arbeitnow API, processes the
 
 ## ETL Process
 
-1. Extract: Retrieves job postings from the Arbeitnow API.
-2. Transform: Converts the data into a Pandas DataFrame and selects relevant columns.
-3. Load: Stores the processed data in PostgreSQL.
+1. **Extract:** Retrieves job postings from the Arbeitnow API.
+2. **Transform:** Converts the data into a Pandas DataFrame and selects relevant columns.
+3. **Load:** Stores the processed data in PostgreSQL.
 
 ## Database
 
-PostgreSQL database: job_market_db
+PostgreSQL database: `job_market_db`
 
-Table: jobs
+Table: `jobs`
+
+## SQL Analysis
+
+The project includes SQL queries to analyze:
+
+- Total number of job postings.
+- Top 10 companies by job postings.
+- Job postings by location.
+- Remote vs non-remote jobs.
+- Most common job tags.
 
 ## How to Run
 
 Install dependencies:
 
-    pip install -r requirements.txt
+```bash
+pip install -r requirements.txt
+```
 
-Configure the .env file with your database credentials.
+Configure the `.env` file with your database credentials.
 
 Run the pipeline:
 
-    python main.py
+```bash
+python main.py
+```
 
 ## Data Source
 
-https://www.arbeitnow.com/api/job-board-api
+[Arbeitnow Job Board API](https://www.arbeitnow.com/api/job-board-api)
